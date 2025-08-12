@@ -1,0 +1,27 @@
+{
+  "name": "gestor-archivos-cli",
+  "version": "1.0.0",
+  "description": "Aplicación de línea de comandos en Node.js para crear, leer, modificar y eliminar archivos de texto.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "help": "node index.js --help",
+    "start:web": "node server.js"
+  },
+  "keywords": [
+    "cli",
+    "node",
+    "fs",
+    "archivos",
+    "texto"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

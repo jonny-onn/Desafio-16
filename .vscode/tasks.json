@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CLI: ayuda",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "index.js",
+        "--help"
+      ],
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "CLI: ejecutar acción",
+      "type": "shell",
+      "command": "node",
+      "args": [
+        "index.js",
+        "${input:accion}",
+        "${input:archivo}",
+        "${input:contenido}"
+      ],
+      "group": "none",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "accion",
+      "type": "pickString",
+      "description": "Acción a ejecutar",
+      "options": ["crear", "leer", "modificar", "eliminar"],
+      "default": "leer"
+    },
+    {
+      "id": "archivo",
+      "type": "promptString",
+      "description": "Nombre o ruta del archivo",
+      "default": "notas.txt"
+    },
+    {
+      "id": "contenido",
+      "type": "promptString",
+      "description": "Contenido (si aplica)",
+      "default": ""
+    }
+  ]
+}
